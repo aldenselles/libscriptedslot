@@ -35,20 +35,33 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
 extern "C" int misty_compass();
-extern "C" void gentle_thorn();
-extern "C" void bright_boulder();
-extern "C" void prime_hollow();
-extern "C" void noble_grove();
+extern "C" void eager_lantern();
+extern "C" void serene_willow();
 
 int main() {
     digit_sum();
     divisor_count();
     collect_triples();
     balanced_sum();
-    gentle_thorn();
-    bright_boulder();
-    prime_hollow();
-    noble_grove();
+    text_length();
+    is_palindrome();
+    eager_lantern();
+    serene_willow();
     return misty_compass();
 }
